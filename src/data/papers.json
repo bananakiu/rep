@@ -1,0 +1,302 @@
+{
+  "emg": {
+    "author": "Vigotsky et al.",
+    "year": 2017,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29354060/",
+    "doi": "10.3389/fphys.2017.00985"
+  },
+  "bench": {
+    "author": "Rodríguez-Ridao et al.",
+    "year": 2020,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33049982/",
+    "doi": "10.3390/ijerph17197339"
+  },
+  "benchGrip": {
+    "author": "Saeterbakken et al.",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34198674/",
+    "doi": "10.3390/ijerph18126444"
+  },
+  "push": {
+    "author": "Cogley et al.",
+    "year": 2005,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16095413/",
+    "doi": "10.1519/15094.1"
+  },
+  "pushLoad": {
+    "author": "Ebben et al.",
+    "year": 2011,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21873902/",
+    "doi": "10.1519/jsc.0b013e31820c8587"
+  },
+  "pushPlus": {
+    "author": "Kang et al.",
+    "year": 2019,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31584855/",
+    "doi": "10.4085/1062-6050-237-18"
+  },
+  "chin": {
+    "author": "Youdas et al.",
+    "year": 2010,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21068680/",
+    "doi": "10.1519/jsc.0b013e3181f1598c"
+  },
+  "pull": {
+    "author": "Lusk et al.",
+    "year": 2010,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20543740/",
+    "doi": "10.1519/jsc.0b013e3181ddb0ab"
+  },
+  "row": {
+    "author": "Fenwick et al.",
+    "year": 2009,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19197209/",
+    "doi": "10.1519/jsc.0b013e3181942019"
+  },
+  "rowGrip": {
+    "author": "Padovan et al.",
+    "year": 2026,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43081124/",
+    "doi": "10.5114/jhk/209550"
+  },
+  "press": {
+    "author": "Saeterbakken et al.",
+    "year": 2013,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23096062/",
+    "doi": "10.1519/jsc.0b013e318276b873"
+  },
+  "raise": {
+    "author": "Coratella et al.",
+    "year": 2020,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32824894/",
+    "doi": "10.3390/ijerph17176015"
+  },
+  "curl": {
+    "author": "Coratella et al.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36976950/",
+    "doi": "10.3390/sports11030064"
+  },
+  "tri": {
+    "author": "Maeo et al.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35819335/",
+    "doi": "10.1080/17461391.2022.2100279"
+  },
+  "squat": {
+    "author": "Kubo et al.",
+    "year": 2019,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31230110/",
+    "doi": "10.1007/s00421-019-04181-y"
+  },
+  "squatDepth": {
+    "author": "Bryanton et al.",
+    "year": 2012,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22797000/",
+    "doi": "10.1519/jsc.0b013e31826791a7"
+  },
+  "squatLoad": {
+    "author": "Gullett et al.",
+    "year": 2009,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19002072/",
+    "doi": "10.1519/jsc.0b013e31818546bb"
+  },
+  "dead": {
+    "author": "Lee et al.",
+    "year": 2018,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30662500/",
+    "doi": "10.1016/j.jesf.2018.08.001"
+  },
+  "sumo": {
+    "author": "Escamilla et al.",
+    "year": 2002,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11932579/",
+    "doi": "10.1097/00005768-200204000-00019"
+  },
+  "bridge": {
+    "author": "Lehecka et al.",
+    "year": 2017,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28900560/",
+    "doi": null
+  },
+  "thrust": {
+    "author": "Plotkin et al.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37877099/",
+    "doi": "10.3389/fphys.2023.1279170"
+  },
+  "calf": {
+    "author": "Kinoshita et al.",
+    "year": 2023,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38156065/",
+    "doi": "10.3389/fphys.2023.1272106"
+  },
+  "legCurl": {
+    "author": "Maeo et al.",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33009197/",
+    "doi": "10.1249/mss.0000000000002523"
+  },
+  "legExt": {
+    "author": "Larsen et al.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39699974/",
+    "doi": "10.1080/02640414.2024.2444713"
+  },
+  "lunge": {
+    "author": "Farrokhi et al.",
+    "year": 2008,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18591759/",
+    "doi": "10.2519/jospt.2008.2634"
+  },
+  "core": {
+    "author": "Escamilla et al.",
+    "year": 2016,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27302152/",
+    "doi": "10.1177/1941738116653931"
+  },
+  "lungeLean": {
+    "author": "Bezerra et al.",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34055138/",
+    "doi": "10.70252/igjm9937"
+  },
+  "fly": {
+    "author": "Welsch et al.",
+    "year": 2005,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15903389/",
+    "doi": "10.1519/14513.1"
+  },
+  "pullGrip": {
+    "author": "Dickie et al.",
+    "year": 2017,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28011412/",
+    "doi": "10.1016/j.jelekin.2016.11.004"
+  },
+  "dips": {
+    "author": "McKenzie et al.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36293792/",
+    "doi": "10.3390/ijerph192013211"
+  },
+  "reverse": {
+    "author": "Schoenfeld et al.",
+    "year": 2013,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23302754/",
+    "doi": "10.1519/jsc.0b013e318281e1e9"
+  },
+  "inclineCurl": {
+    "author": "Kobayashi et al.",
+    "year": 2026,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42829982/",
+    "doi": "10.1080/02640414.2026.2741751"
+  },
+  "curlShoulder": {
+    "author": "Oliveira et al.",
+    "year": 2009,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24150552/",
+    "doi": ""
+  },
+  "shrug": {
+    "author": "Pizzari et al.",
+    "year": 2014,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24342452/",
+    "doi": "10.1016/j.clinbiomech.2013.11.011"
+  },
+  "legPress": {
+    "author": "Martín-Fuentes et al.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34085847/",
+    "doi": "10.1177/19417381211016357"
+  },
+  "pressReview": {
+    "author": "Martín-Fuentes et al.",
+    "year": 2020,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32605065/",
+    "doi": "10.3390/ijerph17134626"
+  },
+  "split": {
+    "author": "Aygun-Polat et al.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40867012/",
+    "doi": "10.1186/s13102-025-01306-z"
+  },
+  "hipAbd": {
+    "author": "de Almeida Paz et al.",
+    "year": 2022,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35500965/",
+    "doi": "10.1016/j.jbmt.2022.01.001"
+  },
+  "straight": {
+    "author": "Okubo et al.",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34455371/",
+    "doi": "10.1016/j.jelekin.2021.102588"
+  },
+  "legFlex": {
+    "author": "Andersson et al.",
+    "year": 1997,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9118976/",
+    "doi": "10.1007/s004210050135"
+  },
+  "hanging": {
+    "author": "McGill et al.",
+    "year": 2015,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25111163/",
+    "doi": "10.1080/02640414.2014.946437"
+  },
+  "backExtension": {
+    "author": "Andersen et al.",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33948095/",
+    "doi": "10.52082/jssm.2021.181"
+  },
+  "goblet": {
+    "author": "Collins et al.",
+    "year": 2021,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34341315/",
+    "doi": "10.1519/jsc.0000000000004094"
+  },
+  "hangKnee": {
+    "author": "Dewberry et al.",
+    "year": 2003,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12828897/",
+    "doi": "10.1016/s0268-0033(03)00096-2"
+  },
+  "bridgeBoth": {
+    "author": "Youdas et al.",
+    "year": 2015,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25671354/",
+    "doi": "10.3109/09593985.2015.1010672"
+  },
+  "benchTiming": {
+    "author": "Lauver et al.",
+    "year": 2016,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25799093/",
+    "doi": "10.1080/17461391.2015.1022605"
+  },
+  "dbAngles": {
+    "author": "Luczak et al.",
+    "year": 2013,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26464884/",
+    "doi": "10.1155/2013/612650"
+  },
+  "benchPull": {
+    "author": "Fischer et al.",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40513198/",
+    "doi": "10.1016/j.jelekin.2025.103025"
+  },
+  "unloaded": {
+    "author": "Isear et al.",
+    "year": 1997,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9107637/",
+    "doi": "10.1097/00005768-199704000-00016"
+  },
+  "trunkLoad": {
+    "author": "Hamlyn et al.",
+    "year": 2007,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18076231/",
+    "doi": "10.1519/r-20366.1"
+  }
+}
