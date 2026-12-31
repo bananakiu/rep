@@ -2,20 +2,21 @@
 
 **Which muscles work when you change a lift?** Explore the movement in 3D, select a muscle and compare two variations at the same point in a repetition.
 
+[**Open Rep**](https://bananakiu.github.io/rep/) · [Download the offline app](https://github.com/bananakiu/rep/releases/latest/download/Rep.html) · [Download the exercise data](https://github.com/bananakiu/rep/releases/latest/download/Rep-Library.json) · [All releases](https://github.com/bananakiu/rep/releases)
+
 Rep is a free, offline web app. A single HTML file contains the model, motion code, illustrations, fonts, study summaries and licenses. It has no account, telemetry, backend or API key.
 
 ![Rep showing the muscle map and study summary for a 30-degree bench press](docs/rep.png)
 
 ## Try it
 
-If you have **Rep.html**, open it in a browser. To build from this source, use Node.js 22.12 or later with npm.
+Jump into a comparison and drag the playhead to move both models together.
 
-```sh
-npm ci
-npm run build
-```
+- [How does the bench angle change the press? Compare 30° and 60° inclines.](https://bananakiu.github.io/rep/#a=bench-30&b=bench-60&t=260)
+- [Follow the biceps through a chin-up and a pull-up.](https://bananakiu.github.io/rep/#a=chin-up&b=pull-up&muscle=biceps&t=310)
+- [Find the soleus in standing and seated calf raises.](https://bananakiu.github.io/rep/#a=calf-stand&b=calf-seat&muscle=soleus&t=280)
 
-Open **dist/index.html** directly. You can move or rename that one file. WebGL 2 enables the interactive model. If it is unavailable, illustrated views, muscle descriptions, the exercise library and research still work. JavaScript is required. If a file manager previews the file as text, open it with a browser.
+For offline use, download **Rep.html** and open it in a browser. WebGL 2 enables the interactive model. If it is unavailable, illustrated views, muscle descriptions, the exercise library and research still work. JavaScript is required.
 
 - **Start with a lift.** Select the exercise name. Search for a name, an abbreviation like RDL, or an equipment and muscle combination such as “cable lats.”
 - **Start with a muscle.** Open **Muscle finder** and choose a group like soleus. Filter exercises by its role or the equipment you have. Select a structure to focus on it or see through the surrounding tissue. The muscle panel links to other variations with a recorded finding for that group.
@@ -24,6 +25,17 @@ Open **dist/index.html** directly. You can move or rename that one file. WebGL 2
 - **Take a copy.** **Share** can save a credited PNG or copy text notes. On a local file, **Save this view** creates a fresh offline copy with the selected exercises, muscle, tab and playback position. When hosted, **Copy link** puts those parameters in the URL fragment.
 
 Bookmarks, labels, equipment visibility and color preferences use browser storage when available. Storage on a local file can depend on the file path and browser. Rep does not synchronize data or include bookmarks in exported HTML. Following a research or license link opens an external site.
+
+## Build from source
+
+Use Node.js 22.12 or later with npm.
+
+```sh
+npm ci
+npm run build
+```
+
+Open **dist/index.html** directly in a browser. You can move or rename that one file.
 
 ## Reading the map
 
